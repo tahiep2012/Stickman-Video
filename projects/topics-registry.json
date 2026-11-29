@@ -536,6 +536,30 @@
         "bình an nội tâm",
         "b6 ink traveler"
       ]
+    },
+    {
+      "slug": "lam-viec-sau-deep-work-ky-nang-song",
+      "channel": "vi",
+      "language": "vi",
+      "project_path": "projects/vi/lam-viec-sau-deep-work-ky-nang-song",
+      "title": "Vì Sao Người Làm Việc 3 Tiếng Sâu Luôn Bỏ Xa Kẻ Cày 10 Tiếng Mệt Mỏi?",
+      "niche": "Kỹ Năng Sống",
+      "category": "Trend",
+      "format": "longform",
+      "duration_seconds": 380.9,
+      "character_style": "B6",
+      "voice": "Hải Đăng",
+      "hook_code": "#05",
+      "setting_motif": "Chiếc bàn làm việc ngập tràn chấm đỏ thông báo, bóng đèn tròn một trăm oát vs tia la de, tháp đá Bollingen của Carl Jung và người chạy tiếp sức kéo lê khối tạ",
+      "has_clock_motif": false,
+      "date": "2026-11-29",
+      "keywords": [
+        "deep work",
+        "làm việc sâu",
+        "tập trung",
+        "kỹ năng sống",
+        "kỷ luật bản thân"
+      ]
     }
   ],
   "backlog_topics": [
